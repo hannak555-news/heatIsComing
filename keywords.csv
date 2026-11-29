@@ -10,7 +10,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Treibhausgase',de,Causes,#F39C12,#b4b02b,2,0.2443590061793942
 'Tropennächte',de,Hazard,#E74C3C,#ff3300,1,0.2266239590464867
 'Temperaturanstieg',de,Hazard,#E74C3C,#ff3300,1,0.2155169514104136
-'Hitzerekord',de,Hazard,#E74C3C,#ff3300,1,0.2132847533202889
 'Hitzewarnung',de,Hazard,#E74C3C,#ff3300,1,0.2129917057675399
 'Hitzetage',de,Hazard,#E74C3C,#ff3300,1,0.2113457833544817
 'Hitzesommer',de,Hazard,#E74C3C,#ff3300,3,0.2103659941422233
@@ -24,6 +23,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Erschöpfung Hitze',de,Impacts,#9B59B6,#cc99ff,1,0.1847119052957777
 'Hitzeschutzplan',de,Adaptation,#27AE60,#fa2311,1,0.184197917484909
 'heiße Temperaturen',de,Hazard,#E74C3C,#ff3300,2,0.1837543494435526
+'Hitzerekord',de,Hazard,#E74C3C,#ff3300,1,0.18129204032224555
 'Klimawandelanpassung',de,Adaptation,#27AE60,#fa2311,1,0.179857578822292
 'Temperatur Sonnenschutz',de,Mitigation,#2980B9,#00cc66,1,0.1731057622072074
 'Wasserknappheit',de,Impacts,#9B59B6,#cc99ff,2,0.1723044977974258
@@ -61,7 +61,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sommertage',de,Hazard,#E74C3C,#ff3300,1,0.1107376426487078
 'nachhaltige Stadtplanung',de,Mitigation,#2980B9,#00cc66,1,0.1088686760488971
 'Wüstentage',de,Hazard,#E74C3C,#fa2311,1,0.1070435960836345
-'Blutregen',de,Hazard,#E74C3C,#ff3300,1,0.10501468633076401
+'Blutregen',de,Hazard,#E74C3C,#ff3300,1,0.105014686330764
 'grüne Infrastruktur',de,Adaptation,#27AE60,#fa2311,3,0.1005877206887679
 'fehlende Vegetation',de,Causes,#F39C12,#b4b02b,1,0.100065820995894
 'Übersterblichkeit',de,Impacts,#9B59B6,#cc99ff,2,0.0973020763844413
