@@ -11,8 +11,8 @@ picture alliance,picture alliance,ORG,0.07964601769911506,0.08849557522123896,de
 EU-Kommission,EU-Kommission,ORG,0.20454545454545459,0.0,de,21.999999999999996
 RKI,RKI,ORG,-0.19565217391304351,0.07246376811594205,de,20.699999999999996
 Greenpeace,Greenpeace,ORG,-0.06134969325153373,0.12269938650306746,de,16.300000000000004
-Deutschland,Deutschland,ORG,0.17320261437908488,0.13071895424836596,de,15.300000000000004
 Berlin,Berlin,ORG,-0.04575163398692809,0.0,de,15.300000000000004
+Deutschland,Deutschland,ORG,0.17320261437908488,0.13071895424836596,de,15.300000000000004
 Die Grünen,Die Grünen,ORG,-0.1580882352941176,0.19117647058823525,de,13.600000000000003
 Deutschen Wetterdienst,Deutschen Wetterdienst,ORG,-0.2014925373134328,0.3582089552238805,de,13.400000000000002
 Hitze,Hitze,ORG,0.23828124999999992,0.039062499999999986,de,12.800000000000004
@@ -20,8 +20,8 @@ WHO,WHO,ORG,-2.0185873175002844e-17,0.0909090909090909,de,11.000000000000002
 WMO,WMO,ORG,-0.12844036697247704,0.0,de,10.900000000000002
 …,…,ORG,-0.160377358490566,0.0,de,10.600000000000001
 GeoSphere Austria,GeoSphere Austria,ORG,0.2924528301886792,0.18867924528301885,de,10.600000000000001
-die Grünen,die Grünen,ORG,0.0,0.0,de,10.000000000000002
 Geosphere Austria,Geosphere Austria,ORG,0.16999999999999996,0.0,de,10.000000000000002
+die Grünen,die Grünen,ORG,0.0,0.0,de,10.000000000000002
 https://epaper.welt.de,https://epaper.welt.de,ORG,0.0,0.0,de,10.000000000000002
 Deutsche Bahn,Deutsche Bahn,ORG,-0.1616161616161616,0.07575757575757576,de,9.9
 F.A.Z.,F.A.Z.,ORG,0.10638297872340426,0.10638297872340426,de,9.4
@@ -30,12 +30,12 @@ Bundestag,Bundestag,ORG,-0.14606741573033707,0.0,de,8.9
 CSU,CSU,ORG,0.15294117647058825,0.0,de,8.5
 Linke,Linke,ORG,-0.33333333333333337,0.0,de,8.1
 Agentur für Gesundheit und Ernährungssicherheit,Agentur für Gesundheit und Ernährungssicherheit,ORG,0.12499999999999997,0.0,de,8.000000000000002
-Petersberger Klimadialog,Petersberger Klimadialog,ORG,0.21666666666666667,0.0,de,8.0
 lby,lby,ORG,0.26249999999999996,0.0,de,8.0
+Petersberger Klimadialog,Petersberger Klimadialog,ORG,0.21666666666666667,0.0,de,8.0
 Grünen,Grünen,ORG,0.3648648648648648,0.045045045045045036,de,7.400000000000001
 AGES,AGES,ORG,0.0,0.0,de,7.100000000000001
 Deutschem Wetterdienst,Deutschem Wetterdienst,ORG,-0.09859154929577463,0.1408450704225352,de,7.1000000000000005
-Special Olympics,Special Olympics,ORG,0.16666666666666666,0.14492753623188406,de,6.9
+Special Olympics,Special Olympics,ORG,0.16911764705882354,0.1470588235294118,de,6.799999999999999
 DLRG,DLRG,ORG,-0.10937499999999999,0.0,de,6.4
 Bund,Bund,ORG,-0.09523809523809525,0.15873015873015872,de,6.300000000000001
 ei…,ei…,ORG,-0.07142857142857142,0.0,de,6.300000000000001
@@ -248,7 +248,7 @@ Hochschule Geisenheim,Hochschule Geisenheim,ORG,0.0,0.0,de,1.9
 Bundespolizei,Bundespolizei,ORG,0.3684210526315789,0.0,de,1.9
 Red Bull,Red Bull,ORG,0.0,0.0,de,1.9
 MV,MV,ORG,0.0,0.0,de,1.9
-Informationsdienst Aldis/Blids,Informationsdienst Aldis/Blids,ORG,-0.18421052631578946,0.5263157894736842,de,1.9
+Informationsdienst Aldis/Blids,Informationsdienst Aldis/Blids,ORG,-0.18421052631578946,0.2631578947368421,de,1.9
 BASF,BASF,ORG,0.0,0.0,de,1.9
 Deutschland…,Deutschland…,ORG,0.0,0.0,de,1.9
 Evangelische Kirche,Evangelische Kirche,ORG,0.0,0.0,de,1.9
@@ -653,8 +653,8 @@ Fachbe…,Fachbe…,ORG,-1.0,0.0,de,1.0
 Conferenze of the Parties“,Conferenze of the Parties“,ORG,0.0,0.0,de,1.0
 Coldplay,Coldplay,ORG,0.0,0.0,de,1.0
 Universität Cambr…,Universität Cambr…,ORG,0.0,0.0,de,1.0
-Europäische Kommission Europas,Europäische Kommission Europas,ORG,0.35,0.0,de,1.0
 Conferenze of the Partie…,Conferenze of the Partie…,ORG,0.0,0.0,de,1.0
+Europäische Kommission Europas,Europäische Kommission Europas,ORG,0.35,0.0,de,1.0
 ETS,ETS,ORG,0.0,0.0,de,1.0
 Welt,Welt,ORG,0.0,0.0,de,1.0
 Fußball-Liga,Fußball-Liga,ORG,0.0,0.0,de,1.0
@@ -727,7 +727,7 @@ Mona…,Mona…,ORG,0.0,0.0,de,1.0
 Temperatur-Rekord +++,Temperatur-Rekord +++,ORG,0.0,0.0,de,1.0
 Kuhstall,Kuhstall,ORG,0.7,0.0,de,1.0
 +++ Hitzewelle,+++ Hitzewelle,ORG,0.0,0.0,de,1.0
-Petersberger …,Petersberger …,ORG,0.0,0.0,de,1.0
+Cop30,Cop30,ORG,0.0,0.0,de,1.0
 Wien mö,Wien mö,ORG,0.0,0.0,de,1.0
 Umweltministerium in,Umweltministerium in,ORG,-0.7,0.0,de,1.0
 Ahoi Piraten!,Ahoi Piraten!,ORG,0.0,0.0,de,1.0
@@ -739,13 +739,13 @@ JMA,JMA,ORG,0.7,0.0,de,1.0
 Kirche,Kirche,ORG,-1.0,0.0,de,1.0
 Konferenz Neustart Berlin,Konferenz Neustart Berlin,ORG,0.0,0.0,de,1.0
 Bundeskan…,Bundeskan…,ORG,0.0,0.0,de,1.0
-Cop30,Cop30,ORG,0.0,0.0,de,1.0
+Petersberger …,Petersberger …,ORG,0.0,0.0,de,1.0
 Elf-Prozent-Tal,Elf-Prozent-Tal,ORG,0.7,0.0,de,1.0
 Deutschen Gesellschaft für Ki…,Deutschen Gesellschaft für Ki…,ORG,-0.7,0.0,de,1.0
 imageBROK…,imageBROK…,ORG,0.0,0.0,de,1.0
 Wettbewerbsfähigkei…,Wettbewerbsfähigkei…,ORG,0.0,0.0,de,1.0
-Hochschule…,Hochschule…,ORG,-0.7,0.0,de,1.0
 Petersburger Klimadialog,Petersburger Klimadialog,ORG,0.0,0.0,de,1.0
+Hochschule…,Hochschule…,ORG,-0.7,0.0,de,1.0
 Starkregen,Starkregen,ORG,0.0,0.0,de,1.0
 Pl…,Pl…,ORG,0.0,0.0,de,1.0
 dari…,dari…,ORG,0.0,0.0,de,1.0
@@ -957,9 +957,9 @@ Kuriose WM-Storys,Kuriose WM-Storys,ORG,-1.0,0.0,de,1.0
 Tag der offenen Tür,Tag der offenen Tür,ORG,0.7,0.0,de,1.0
 Touri…,Touri…,ORG,0.0,0.0,de,1.0
 Stadtfest,Stadtfest,ORG,0.0,0.0,de,1.0
+IHKN,IHKN,ORG,0.0,0.0,de,1.0
 Hitze“,Hitze“,ORG,0.0,0.0,de,1.0
 Technischen Universität Dresden,Technischen Universität Dresden,ORG,0.0,0.0,de,1.0
-IHKN,IHKN,ORG,0.0,0.0,de,1.0
 Agrar- und Umweltministeriums hervorge…,Agrar- und Umweltministeriums hervorge…,ORG,0.0,0.0,de,1.0
 UKE,UKE,ORG,0.0,0.0,de,1.0
 Verkehrs- und Umweltverbä…,Verkehrs- und Umweltverbä…,ORG,0.0,0.0,de,1.0
@@ -989,14 +989,14 @@ Deutschen Wette…,Deutschen Wette…,ORG,0.0,0.0,de,1.0
 Wass…,Wass…,ORG,0.0,0.0,de,1.0
 SHANGHAI,SHANGHAI,ORG,0.0,0.0,de,1.0
 SEHK,SEHK,ORG,0.0,0.0,de,1.0
-Wasserentnahm…,Wasserentnahm…,ORG,0.0,0.0,de,1.0
+Was…,Was…,ORG,0.0,0.0,de,1.0
 Pr…,Pr…,ORG,0.0,0.0,de,1.0
 Hitz…,Hitz…,ORG,0.35,0.0,de,1.0
 Kommune,Kommune,ORG,0.0,0.0,de,1.0
 ACV Automobil-Club Verkehr,ACV Automobil-Club Verkehr,ORG,0.0,0.0,de,1.0
 G…,G…,ORG,0.7,0.0,de,1.0
 Teile Deutschlands,Teile Deutschlands,ORG,0.0,0.0,de,1.0
-Was…,Was…,ORG,0.0,0.0,de,1.0
+Wasserentnahm…,Wasserentnahm…,ORG,0.0,0.0,de,1.0
 Schutzmaßna…,Schutzmaßna…,ORG,1.0,0.0,de,1.0
 Can Art,Can Art,ORG,0.0,0.0,de,1.0
 Mallorca!,Mallorca!,ORG,0.0,0.0,de,1.0
@@ -1053,9 +1053,9 @@ ses Figueres,ses Figueres,ORG,0.0,0.0,de,1.0
 Energie & Klima,Energie & Klima,ORG,0.7,0.0,de,1.0
 Nit…,Nit…,ORG,0.0,0.0,de,1.0
 Stadtwerke…,Stadtwerke…,ORG,0.0,0.0,de,1.0
-Getränkeabfüller Urstromquelle,Getränkeabfüller Urstromquelle,ORG,0.0,0.0,de,1.0
-Autobahn GmbH des Bundes,Autobahn GmbH des Bundes,ORG,0.0,0.0,de,1.0
 Tesla,Tesla,ORG,0.0,0.0,de,1.0
+Autobahn GmbH des Bundes,Autobahn GmbH des Bundes,ORG,0.0,0.0,de,1.0
+Getränkeabfüller Urstromquelle,Getränkeabfüller Urstromquelle,ORG,0.0,0.0,de,1.0
 Pressespr…,Pressespr…,ORG,0.0,0.0,de,1.0
 Rote Kreuz,Rote Kreuz,ORG,-0.7,0.0,de,1.0
 PA Images,PA Images,ORG,-1.0,0.0,de,1.0
