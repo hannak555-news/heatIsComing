@@ -23,13 +23,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Erschöpfung Hitze',de,Impacts,#9B59B6,#cc99ff,1,0.1847119052957777
 'Hitzeschutzplan',de,Adaptation,#27AE60,#fa2311,1,0.184197917484909
 'heiße Temperaturen',de,Hazard,#E74C3C,#ff3300,2,0.1837543494435526
-'Hitzerekord',de,Hazard,#E74C3C,#ff3300,1,0.18129204032224555
+'Hitzerekord',de,Hazard,#E74C3C,#ff3300,1,0.1812920403222455
 'Klimawandelanpassung',de,Adaptation,#27AE60,#fa2311,1,0.179857578822292
 'Temperatur Sonnenschutz',de,Mitigation,#2980B9,#00cc66,1,0.1731057622072074
 'Wasserknappheit',de,Impacts,#9B59B6,#cc99ff,2,0.1723044977974258
 'Sommernächte',de,Hazard,#E74C3C,#ff3300,2,0.1719504684175806
 'Klimaanlage',de,Adaptation,#27AE60,#fa2311,3,0.1698410326106155
-'Gebäudekühlung',de,Adaptation,#27AE60,#fa2311,1,0.1693687664056095
 'Bodenversiegelung',de,Causes,#F39C12,#b4b02b,1,0.1626003863694682
 'Temperatur Schatten',de,Mitigation,#2980B9,#00cc66,2,0.1568430877548469
 'Gesundheitsrisiken Hitze',de,Impacts,#9B59B6,#cc99ff,1,0.1564291934866875
@@ -40,6 +39,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitzetote',de,Impacts,#9B59B6,#dd99ee,1,0.1494626082753782
 'Trinkwasserspender',de,Adaptation,#27AE60,#fa2311,1,0.1493086930843946
 'Sonnensegel',de,Adaptation,#27AE60,#fa2311,2,0.1469107319227424
+'Gebäudekühlung',de,Adaptation,#27AE60,#fa2311,1,0.14411346644476808
 'Heiße Tage',de,Hazard,#E74C3C,#ff3300,3,0.1441018845897723
 'Hitzewelle Klimawandel',de,Causes,#F39C12,#c4b03b,2,0.1389005255337546
 'Rekordtemperaturen',de,Hazard,#E74C3C,#ff3300,1,0.1364978057553076
