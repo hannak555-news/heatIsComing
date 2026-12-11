@@ -16,7 +16,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Saharastaub',de,Hazard,#E74C3C,#ff3300,1,0.2013824741270203
 'Hitzestress',de,Impacts,#9B59B6,#cc99ff,3,0.1924010984293092
 'Anpassungsstrategie Hitze',de,Adaptation,#27AE60,#fa2311,2,0.1921444882314033
-'Klimaanpassung',de,Adaptation,#27AE60,#fa2311,2,0.1874869137054287
 'Hitzschlag',de,Impacts,#9B59B6,#cc99ff,2,0.1863301676678581
 'extreme Temperaturen',de,Hazard,#E74C3C,#ff3300,3,0.1856453426250842
 'globale Erwärmung',de,Causes,#F39C12,#b4b02b,2,0.1851286528435304
@@ -30,6 +29,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sommernächte',de,Hazard,#E74C3C,#ff3300,2,0.1719504684175806
 'Klimaanlage',de,Adaptation,#27AE60,#fa2311,3,0.1698410326106155
 'Bodenversiegelung',de,Causes,#F39C12,#b4b02b,1,0.1626003863694682
+'Klimaanpassung',de,Adaptation,#27AE60,#fa2311,1,0.15936420664961437
 'Temperatur Schatten',de,Mitigation,#2980B9,#00cc66,2,0.1568430877548469
 'Gesundheitsrisiken Hitze',de,Impacts,#9B59B6,#cc99ff,1,0.1564291934866875
 'Hochdruckgebiet',de,Causes,#F39C12,#b4b02b,2,0.1559512485012542
@@ -69,7 +69,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sonnenstich',de,Impacts,#9B59B6,#cc99ff,1,0.0878621464455133
 'Wärmeperiode',de,Hazard,#E74C3C,#ff3300,1,0.0789708468653508
 'Notfallplan Hitze',de,Adaptation,#27AE60,#fa2311,1,0.0717828064287797
-'Temperatur Trinken',de,Mitigation,#2980B9,#00cc66,3,0.07158463272402092
+'Temperatur Trinken',de,Mitigation,#2980B9,#00cc66,3,0.0715846327240209
 'Ernteausfälle Hitze',de,Impacts,#9B59B6,#cc99ff,1,0.0580991134026963
 'Temperaturen Gesundheitsrisiken',de,Impacts,#9B59B6,#cc99ff,1,0.0527953870625898
 'CO₂-Anstieg',de,Causes,#F39C12,#b4b02b,2,0.0462471243427878
