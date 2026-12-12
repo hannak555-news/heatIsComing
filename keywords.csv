@@ -29,7 +29,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sommernächte',de,Hazard,#E74C3C,#ff3300,2,0.1719504684175806
 'Klimaanlage',de,Adaptation,#27AE60,#fa2311,3,0.1698410326106155
 'Bodenversiegelung',de,Causes,#F39C12,#b4b02b,1,0.1626003863694682
-'Klimaanpassung',de,Adaptation,#27AE60,#fa2311,1,0.15936420664961437
+'Klimaanpassung',de,Adaptation,#27AE60,#fa2311,1,0.1593642066496143
 'Temperatur Schatten',de,Mitigation,#2980B9,#00cc66,2,0.1568430877548469
 'Gesundheitsrisiken Hitze',de,Impacts,#9B59B6,#cc99ff,1,0.1564291934866875
 'Hochdruckgebiet',de,Causes,#F39C12,#b4b02b,2,0.1559512485012542
@@ -78,8 +78,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Verkehrswende',de,Mitigation,#2980B9,#00cc66,2,0.0415777990704033
 'CO₂-Neutralität',de,Mitigation,#2980B9,#00cc66,1,0.0284322287720406
 'Treibhausgasreduktion',de,Mitigation,#2980B9,#00cc66,1,0.0278330058694583
-'fehlende Luftzirkulation',de,Causes,#F39C12,#b4b02b,1,0.0273578154350405
 'städtische Wärmeinsel',de,Causes,#F39C12,#b4b02b,1,0.0270237187021529
+'fehlende Luftzirkulation',de,Causes,#F39C12,#b4b02b,1,0.023254143119784423
 'Hitze Blow-ups',de,Impacts,#9B59B6,#cc99ff,1,0.0227343994382746
 'Tropentage',de,Hazard,#E74C3C,#ff3300,1,0.0186661278455027
 'UHI',de,Causes,#F39C12,#b4b02b,1,0.0174417889880312
