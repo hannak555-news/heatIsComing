@@ -21,7 +21,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitzeschutzplan',de,Adaptation,#27AE60,#fa2311,1,0.184197917484909
 'heiße Temperaturen',de,Hazard,#E74C3C,#ff3300,2,0.1837543494435526
 'Hitzerekord',de,Hazard,#E74C3C,#ff3300,1,0.1812920403222455
-'Klimawandelanpassung',de,Adaptation,#27AE60,#fa2311,1,0.179857578822292
 'Hitzesommer',de,Hazard,#E74C3C,#ff3300,2,0.1788119950208898
 'Temperatur Sonnenschutz',de,Mitigation,#2980B9,#00cc66,1,0.1731057622072074
 'Wasserknappheit',de,Impacts,#9B59B6,#cc99ff,2,0.1723044977974258
@@ -34,6 +33,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hochdruckgebiet',de,Causes,#F39C12,#b4b02b,2,0.1559512485012542
 'Hitzeperiode',de,Hazard,#E74C3C,#ff3300,1,0.1557723252075938
 'Fassadenbegrünung',de,Adaptation,#27AE60,#fa2311,1,0.1552523585129139
+'Klimawandelanpassung',de,Adaptation,#27AE60,#fa2311,1,0.1528789419989482
 'Klimawandelanpassung',de,Mitigation,#2980B9,#00cc66,1,0.1502029186745842
 'Hitzetote',de,Impacts,#9B59B6,#dd99ee,1,0.1494626082753782
 'Trinkwasserspender',de,Adaptation,#27AE60,#fa2311,1,0.1493086930843946
