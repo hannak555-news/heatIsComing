@@ -53,7 +53,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Dachbegrünung',de,Adaptation,#27AE60,#fa2311,1,0.1241289744163798
 'städtische Klimaanpassung',de,Adaptation,#27AE60,#fa2311,1,0.1218992570177702
 'Hitzefrei',de,Adaptation,#27AE60,#fa2311,1,0.1217981642825102
-'Hochsommer',de,Hazard,#E74C3C,#ff3300,3,0.1198012917219667
 'Sonnenbrand',de,Impacts,#9B59B6,#cc99ff,1,0.1184441303727315
 'Frühwarnsystem Hitze',de,Adaptation,#27AE60,#fa2311,1,0.1168553801187064
 'stabile Wetterlage',de,Causes,#F39C12,#b4b02b,1,0.1164459546841358
@@ -61,6 +60,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'blaue Infrastruktur',de,Adaptation,#27AE60,#fa2311,1,0.1092958608074161
 'nachhaltige Stadtplanung',de,Mitigation,#2980B9,#00cc66,1,0.1088686760488971
 'Wüstentage',de,Hazard,#E74C3C,#fa2311,1,0.1070435960836345
+'Hochsommer',de,Hazard,#E74C3C,#ff3300,2,0.10183163796367169
 'grüne Infrastruktur',de,Adaptation,#27AE60,#fa2311,3,0.1005877206887679
 'fehlende Vegetation',de,Causes,#F39C12,#b4b02b,1,0.100065820995894
 'Übersterblichkeit',de,Impacts,#9B59B6,#cc99ff,2,0.0973020763844413
