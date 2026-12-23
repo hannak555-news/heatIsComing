@@ -60,13 +60,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'blaue Infrastruktur',de,Adaptation,#27AE60,#fa2311,1,0.1092958608074161
 'nachhaltige Stadtplanung',de,Mitigation,#2980B9,#00cc66,1,0.1088686760488971
 'Wüstentage',de,Hazard,#E74C3C,#fa2311,1,0.1070435960836345
-'Hochsommer',de,Hazard,#E74C3C,#ff3300,2,0.10183163796367169
+'Hochsommer',de,Hazard,#E74C3C,#ff3300,2,0.1018316379636716
 'grüne Infrastruktur',de,Adaptation,#27AE60,#fa2311,3,0.1005877206887679
-'fehlende Vegetation',de,Causes,#F39C12,#b4b02b,1,0.100065820995894
 'Übersterblichkeit',de,Impacts,#9B59B6,#cc99ff,2,0.0973020763844413
 'Blutregen',de,Hazard,#E74C3C,#ff3300,1,0.0895625133811494
 'Sonnenintensität',de,Hazard,#E74C3C,#ff3300,1,0.0882409775787271
 'Sonnenstich',de,Impacts,#9B59B6,#cc99ff,1,0.0878621464455133
+'fehlende Vegetation',de,Causes,#F39C12,#b4b02b,1,0.08550599284650989
 'Wärmeperiode',de,Hazard,#E74C3C,#ff3300,1,0.0789708468653508
 'Notfallplan Hitze',de,Adaptation,#27AE60,#fa2311,1,0.0717828064287797
 'Temperatur Trinken',de,Mitigation,#2980B9,#00cc66,3,0.0715846327240209
