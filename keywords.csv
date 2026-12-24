@@ -56,7 +56,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Frühwarnsystem Hitze',de,Adaptation,#27AE60,#fa2311,1,0.1168553801187064
 'stabile Wetterlage',de,Causes,#F39C12,#b4b02b,1,0.1164459546841358
 'Sommertage',de,Hazard,#E74C3C,#ff3300,1,0.1107376426487078
-'Stadtbegrünung',de,Adaptation,#27AE60,#fa2311,1,0.11044887012768152
+'Stadtbegrünung',de,Adaptation,#27AE60,#fa2311,1,0.1104488701276815
 'blaue Infrastruktur',de,Adaptation,#27AE60,#fa2311,1,0.1092958608074161
 'nachhaltige Stadtplanung',de,Mitigation,#2980B9,#00cc66,1,0.1088686760488971
 'Wüstentage',de,Hazard,#E74C3C,#fa2311,1,0.1070435960836345
@@ -83,5 +83,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitze Blow-ups',de,Impacts,#9B59B6,#cc99ff,1,0.0227343994382746
 'Tropentage',de,Hazard,#E74C3C,#ff3300,1,0.0186661278455027
 'UHI',de,Causes,#F39C12,#b4b02b,1,0.0174417889880312
-'Omegawetterlage',de,Causes,#F39C12,#c4b03b,1,0.0093219054559734
+'Omegawetterlage',de,Causes,#F39C12,#c4b03b,1,0.00792361963757739
 'anthropogene Emissionen',de,Causes,#F39C12,#b4b02b,1,0.006656263105725
