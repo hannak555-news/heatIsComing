@@ -13,7 +13,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitzewarnung',de,Hazard,#E74C3C,#ff3300,1,0.2129917057675399
 'Hitzetage',de,Hazard,#E74C3C,#ff3300,1,0.2113457833544817
 'Saharastaub',de,Hazard,#E74C3C,#ff3300,1,0.2013824741270203
-'Anpassungsstrategie Hitze',de,Adaptation,#27AE60,#fa2311,2,0.1921444882314033
 'Hitzschlag',de,Impacts,#9B59B6,#cc99ff,2,0.1863301676678581
 'extreme Temperaturen',de,Hazard,#E74C3C,#ff3300,3,0.1856453426250842
 'globale Erwärmung',de,Causes,#F39C12,#b4b02b,2,0.1851286528435304
@@ -27,6 +26,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sommernächte',de,Hazard,#E74C3C,#ff3300,2,0.1719504684175806
 'Klimaanlage',de,Adaptation,#27AE60,#fa2311,3,0.1698410326106155
 'Hitzestress',de,Impacts,#9B59B6,#cc99ff,1,0.1635410086649128
+'Anpassungsstrategie Hitze',de,Adaptation,#27AE60,#fa2311,1,0.1633228149966928
 'Klimaanpassung',de,Adaptation,#27AE60,#fa2311,1,0.1593642066496143
 'Temperatur Schatten',de,Mitigation,#2980B9,#00cc66,2,0.1568430877548469
 'Gesundheitsrisiken Hitze',de,Impacts,#9B59B6,#cc99ff,1,0.1564291934866875
@@ -83,5 +83,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitze Blow-ups',de,Impacts,#9B59B6,#cc99ff,1,0.0227343994382746
 'Tropentage',de,Hazard,#E74C3C,#ff3300,1,0.0186661278455027
 'UHI',de,Causes,#F39C12,#b4b02b,1,0.0174417889880312
-'Omegawetterlage',de,Causes,#F39C12,#c4b03b,1,0.00792361963757739
+'Omegawetterlage',de,Causes,#F39C12,#c4b03b,1,0.0079236196375773
 'anthropogene Emissionen',de,Causes,#F39C12,#b4b02b,1,0.006656263105725
