@@ -36,7 +36,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Klimawandelanpassung',de,Adaptation,#27AE60,#fa2311,1,0.1528789419989482
 'Klimawandelanpassung',de,Mitigation,#2980B9,#00cc66,1,0.1502029186745842
 'Hitzetote',de,Impacts,#9B59B6,#dd99ee,1,0.1494626082753782
-'Trinkwasserspender',de,Adaptation,#27AE60,#fa2311,1,0.1493086930843946
 'Sonnensegel',de,Adaptation,#27AE60,#fa2311,2,0.1469107319227424
 'Gebäudekühlung',de,Adaptation,#27AE60,#fa2311,1,0.144113466444768
 'Heiße Tage',de,Hazard,#E74C3C,#ff3300,3,0.1441018845897723
@@ -47,6 +46,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Emissionsreduktion',de,Mitigation,#2980B9,#00cc66,1,0.131118031340447
 'Warmluft',de,Hazard,#E74C3C,#ff3300,1,0.1275677474330242
 'Warmluft',de,Hazard,#E74C3C,#ff3300,1,0.1275677474330242
+'Trinkwasserspender',de,Adaptation,#27AE60,#fa2311,1,0.1269123891217354
 'Sommerhitze',de,Hazard,#E74C3C,#ff3300,2,0.1267389945263967
 'Klimaneutralität',de,Mitigation,#2980B9,#00cc66,3,0.1262931550154568
 'Dachbegrünung',de,Adaptation,#27AE60,#fa2311,1,0.1241289744163798
