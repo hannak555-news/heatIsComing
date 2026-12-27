@@ -55,7 +55,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sonnenbrand',de,Impacts,#9B59B6,#cc99ff,1,0.1184441303727315
 'Frühwarnsystem Hitze',de,Adaptation,#27AE60,#fa2311,1,0.1168553801187064
 'stabile Wetterlage',de,Causes,#F39C12,#b4b02b,1,0.1164459546841358
-'Sommertage',de,Hazard,#E74C3C,#ff3300,1,0.1107376426487078
 'Stadtbegrünung',de,Adaptation,#27AE60,#fa2311,1,0.1104488701276815
 'blaue Infrastruktur',de,Adaptation,#27AE60,#fa2311,1,0.1092958608074161
 'nachhaltige Stadtplanung',de,Mitigation,#2980B9,#00cc66,1,0.1088686760488971
@@ -63,11 +62,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hochsommer',de,Hazard,#E74C3C,#ff3300,2,0.1018316379636716
 'grüne Infrastruktur',de,Adaptation,#27AE60,#fa2311,3,0.1005877206887679
 'Übersterblichkeit',de,Impacts,#9B59B6,#cc99ff,2,0.0973020763844413
+'Sommertage',de,Hazard,#E74C3C,#ff3300,1,0.09502710125140164
 'Blutregen',de,Hazard,#E74C3C,#ff3300,1,0.0895625133811494
 'Sonnenstich',de,Impacts,#9B59B6,#cc99ff,1,0.0878621464455133
 'fehlende Vegetation',de,Causes,#F39C12,#b4b02b,1,0.0855059928465098
 'Wärmeperiode',de,Hazard,#E74C3C,#ff3300,1,0.0789708468653508
-'Sonnenintensität',de,Hazard,#E74C3C,#ff3300,1,0.07545489094191804
+'Sonnenintensität',de,Hazard,#E74C3C,#ff3300,1,0.075454890941918
 'Notfallplan Hitze',de,Adaptation,#27AE60,#fa2311,1,0.0717828064287797
 'Temperatur Trinken',de,Mitigation,#2980B9,#00cc66,3,0.0715846327240209
 'Ernteausfälle Hitze',de,Impacts,#9B59B6,#cc99ff,1,0.0580991134026963
