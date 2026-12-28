@@ -38,7 +38,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitzetote',de,Impacts,#9B59B6,#dd99ee,1,0.1494626082753782
 'Sonnensegel',de,Adaptation,#27AE60,#fa2311,2,0.1469107319227424
 'Gebäudekühlung',de,Adaptation,#27AE60,#fa2311,1,0.144113466444768
-'Heiße Tage',de,Hazard,#E74C3C,#ff3300,3,0.1441018845897723
 'Hitzewelle Klimawandel',de,Causes,#F39C12,#c4b03b,2,0.1389005255337546
 'Bodenversiegelung',de,Causes,#F39C12,#b4b02b,1,0.1385103584140479
 'Rekordtemperaturen',de,Hazard,#E74C3C,#ff3300,1,0.1364978057553076
@@ -46,6 +45,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Emissionsreduktion',de,Mitigation,#2980B9,#00cc66,1,0.131118031340447
 'Warmluft',de,Hazard,#E74C3C,#ff3300,1,0.1275677474330242
 'Warmluft',de,Hazard,#E74C3C,#ff3300,1,0.1275677474330242
+'Heiße Tage',de,Hazard,#E74C3C,#ff3300,3,0.12743766690130645
 'Trinkwasserspender',de,Adaptation,#27AE60,#fa2311,1,0.1269123891217354
 'Sommerhitze',de,Hazard,#E74C3C,#ff3300,2,0.1267389945263967
 'Klimaneutralität',de,Mitigation,#2980B9,#00cc66,3,0.1262931550154568
@@ -79,7 +79,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'CO₂-Neutralität',de,Mitigation,#2980B9,#00cc66,1,0.0284322287720406
 'Treibhausgasreduktion',de,Mitigation,#2980B9,#00cc66,1,0.0278330058694583
 'fehlende Luftzirkulation',de,Causes,#F39C12,#b4b02b,1,0.0232541431197844
-'städtische Wärmeinsel',de,Causes,#F39C12,#b4b02b,1,0.022970160896829964
+'städtische Wärmeinsel',de,Causes,#F39C12,#b4b02b,1,0.0229701608968299
 'Hitze Blow-ups',de,Impacts,#9B59B6,#cc99ff,1,0.0193242395225334
 'Tropentage',de,Hazard,#E74C3C,#ff3300,1,0.0186661278455027
 'UHI',de,Causes,#F39C12,#b4b02b,1,0.0174417889880312
