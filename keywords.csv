@@ -45,7 +45,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Emissionsreduktion',de,Mitigation,#2980B9,#00cc66,1,0.131118031340447
 'Warmluft',de,Hazard,#E74C3C,#ff3300,1,0.1275677474330242
 'Warmluft',de,Hazard,#E74C3C,#ff3300,1,0.1275677474330242
-'Heiße Tage',de,Hazard,#E74C3C,#ff3300,3,0.12743766690130645
+'Heiße Tage',de,Hazard,#E74C3C,#ff3300,3,0.1274376669013064
 'Trinkwasserspender',de,Adaptation,#27AE60,#fa2311,1,0.1269123891217354
 'Sommerhitze',de,Hazard,#E74C3C,#ff3300,2,0.1267389945263967
 'Klimaneutralität',de,Mitigation,#2980B9,#00cc66,3,0.1262931550154568
@@ -83,5 +83,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitze Blow-ups',de,Impacts,#9B59B6,#cc99ff,1,0.0193242395225334
 'Tropentage',de,Hazard,#E74C3C,#ff3300,1,0.0186661278455027
 'UHI',de,Causes,#F39C12,#b4b02b,1,0.0174417889880312
-'Omegawetterlage',de,Causes,#F39C12,#c4b03b,1,0.0079236196375773
+'Omegawetterlage',de,Causes,#F39C12,#c4b03b,1,0.006735076691940705
 'anthropogene Emissionen',de,Causes,#F39C12,#b4b02b,1,0.006656263105725
