@@ -65,8 +65,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sommertage',de,Hazard,#E74C3C,#ff3300,1,0.0950271012514016
 'Blutregen',de,Hazard,#E74C3C,#ff3300,1,0.0895625133811494
 'Sonnenstich',de,Impacts,#9B59B6,#cc99ff,1,0.0878621464455133
-'fehlende Vegetation',de,Causes,#F39C12,#b4b02b,1,0.0855059928465098
 'Wärmeperiode',de,Hazard,#E74C3C,#ff3300,1,0.0789708468653508
+'fehlende Vegetation',de,Causes,#F39C12,#b4b02b,1,0.07298012391953333
 'Notfallplan Hitze',de,Adaptation,#27AE60,#fa2311,1,0.0717828064287797
 'Temperatur Trinken',de,Mitigation,#2980B9,#00cc66,3,0.0715846327240209
 'Sonnenintensität',de,Hazard,#E74C3C,#ff3300,1,0.0645867173006303
@@ -83,5 +83,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitze Blow-ups',de,Impacts,#9B59B6,#cc99ff,1,0.0193242395225334
 'Tropentage',de,Hazard,#E74C3C,#ff3300,1,0.0186661278455027
 'UHI',de,Causes,#F39C12,#b4b02b,1,0.0174417889880312
-'Omegawetterlage',de,Causes,#F39C12,#c4b03b,1,0.006735076691940705
+'Omegawetterlage',de,Causes,#F39C12,#c4b03b,1,0.0067350766919407
 'anthropogene Emissionen',de,Causes,#F39C12,#b4b02b,1,0.006656263105725
