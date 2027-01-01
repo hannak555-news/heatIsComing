@@ -75,13 +75,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'CO₂-Anstieg',de,Causes,#F39C12,#b4b02b,2,0.0462471243427878
 'dehydrieren',de,Impacts,#9B59B6,#cc99ff,1,0.045052680427585
 'Verkehrswende',de,Mitigation,#2980B9,#00cc66,2,0.0415777990704033
-'urbaner Hitzeinseleffekt',de,Causes,#F39C12,#b4b02b,1,0.031556711650326946
+'urbaner Hitzeinseleffekt',de,Causes,#F39C12,#b4b02b,1,0.0315567116503269
 'CO₂-Neutralität',de,Mitigation,#2980B9,#00cc66,1,0.0284322287720406
 'Treibhausgasreduktion',de,Mitigation,#2980B9,#00cc66,1,0.0278330058694583
 'fehlende Luftzirkulation',de,Causes,#F39C12,#b4b02b,1,0.0232541431197844
 'städtische Wärmeinsel',de,Causes,#F39C12,#b4b02b,1,0.0229701608968299
 'Hitze Blow-ups',de,Impacts,#9B59B6,#cc99ff,1,0.0193242395225334
-'Tropentage',de,Hazard,#E74C3C,#ff3300,1,0.0186661278455027
 'UHI',de,Causes,#F39C12,#b4b02b,1,0.0174417889880312
+'Tropentage',de,Hazard,#E74C3C,#ff3300,1,0.015866208668677294
 'Omegawetterlage',de,Causes,#F39C12,#c4b03b,1,0.0067350766919407
 'anthropogene Emissionen',de,Causes,#F39C12,#b4b02b,1,0.0056578236398662
