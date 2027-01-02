@@ -40,7 +40,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitzewelle Klimawandel',de,Causes,#F39C12,#c4b03b,2,0.1389005255337546
 'Bodenversiegelung',de,Causes,#F39C12,#b4b02b,1,0.1385103584140479
 'Rekordtemperaturen',de,Hazard,#E74C3C,#ff3300,1,0.1364978057553076
-'Temperatur Schatten',de,Mitigation,#2980B9,#00cc66,1,0.13331692459161987
+'Temperatur Schatten',de,Mitigation,#2980B9,#00cc66,1,0.1333169245916198
 'Schattenplätze',de,Adaptation,#27AE60,#fa2311,1,0.1322983558770724
 'Emissionsreduktion',de,Mitigation,#2980B9,#00cc66,1,0.131118031340447
 'Warmluft',de,Hazard,#E74C3C,#ff3300,1,0.1275677474330242
@@ -61,10 +61,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hochsommer',de,Hazard,#E74C3C,#ff3300,2,0.1018316379636716
 'grüne Infrastruktur',de,Adaptation,#27AE60,#fa2311,3,0.1005877206887679
 'Übersterblichkeit',de,Impacts,#9B59B6,#cc99ff,2,0.0973020763844413
-'Sommertage',de,Hazard,#E74C3C,#ff3300,1,0.0950271012514016
 'nachhaltige Stadtplanung',de,Mitigation,#2980B9,#00cc66,1,0.0926883896415625
 'Blutregen',de,Hazard,#E74C3C,#ff3300,1,0.0895625133811494
 'Sonnenstich',de,Impacts,#9B59B6,#cc99ff,1,0.0878621464455133
+'Sommertage',de,Hazard,#E74C3C,#ff3300,1,0.08152312606369135
 'Wärmeperiode',de,Hazard,#E74C3C,#ff3300,1,0.0789708468653508
 'fehlende Vegetation',de,Causes,#F39C12,#b4b02b,1,0.0729801239195333
 'Notfallplan Hitze',de,Adaptation,#27AE60,#fa2311,1,0.0717828064287797
